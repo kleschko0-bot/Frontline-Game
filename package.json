@@ -1,0 +1,25 @@
+{
+  "name": "frontline-game",
+  "version": "1.0.0",
+  "description": "Frontline game",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.frontline.game",
+    "productName": "Frontline",
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "index.html",
+      "main.js"
+    ]
+  }
+}
